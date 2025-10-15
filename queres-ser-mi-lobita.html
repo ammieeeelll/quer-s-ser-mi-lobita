@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Querés ser mi lobita?</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f4f4f4;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      background-color: #ff4081;
+      color: white;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background-color: #d81b60;
+    }
+    #imagen {
+      display: none;
+      margin-top: 30px;
+      max-width: 80%;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <h1>¿Querés ser mi lobita?</h1>
+  <div>
+    <button id="si">Sí</button>
+    <button id="no">No</button>
+  </div>
+  <img id="imagen" src="" alt="Imagen elegida">
+
+  <script>
+    const btnSi = document.getElementById('si');
+    const btnNo = document.getElementById('no');
+    const imagen = document.getElementById('imagen');
+
+    btnSi.addEventListener('click', () => {
+      imagen.src = 'tu-imagen.jpg'; // Cambia esta ruta por tu imagen
+      imagen.style.display = 'block';
+    });
+
+    btnNo.addEventListener('click', () => {
+      imagen.style.display = 'none';
+    });
+  </script>
+</body>
+</html>
